@@ -1,0 +1,4 @@
+/* Reviewable dialogs have a blur backdrop that causes terrible performance on my machine */
+dialog::backdrop {
+  backdrop-filter: initial !important;
+}
